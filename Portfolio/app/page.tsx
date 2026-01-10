@@ -1,10 +1,21 @@
 import Image from "next/image";
+import "./globals.css";
+import styles from "./page.module.css";
 
 export default function Home() {
   return (
-    <main className="min-h-screen flex items-center justify-center bg-white text-black">
-      <h1 className="text-4xl font-bold">Hello! Portfolio coming soon ✨</h1>
+    // This is a comment
+    <main className={styles.main}>
+      <h1 className={styles.title}>Portfolio coming soon ✨ </h1>
+      <Image 
+        src="/images/kitty.jpg" 
+        alt="Kitty failed to load" 
+        title="Kitty"
+        width={300}
+        height={300}
+        />
+      <h2> This is the second header </h2>
+      <p className={styles.paragraph}> This is a paragraph </p>
     </main>
-  );
-}
+)}
 
